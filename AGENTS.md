@@ -20,7 +20,7 @@ Do not add dependencies or replace the stack unless asked.
 
 ## Skills and Docs
 
-Use relevant installed skills for framework-specific work.
+Project agent skills live in `.agents/skills/`; `skills-lock.json` at the repo root pins their sources and versions. Use relevant installed skills for framework-specific work before improvising.
 
 For Next.js-specific uncertainty, prefer the installed docs in `node_modules/next/dist/docs/`.
 
